@@ -28,17 +28,17 @@ public class Main {
         Dean dean = new Dean(1001, "Крыловецкий А. А.", "akryl@cs.vsu.ru");
         fkn.setDean(dean);
 
-        // Научные сотрудники
-        ResearchAssociate emp1 = new ResearchAssociate(1234, "Борисов Дмитрий Николаевич",
-                "borisov@cs.vsu.ru", "разработка БПЛА");
-        ResearchAssociate emp2 = new ResearchAssociate(1235, "Максимов Алексей Владимирович",
-                "maksimov@cs.vsu.ru", "технологии интернет вещей");
-        ResearchAssociate emp3 = new ResearchAssociate(1236, "Толстобров Александр Павлович",
-                "tolstobrov@cs.vsu.ru", "разработка расширений Moodle");
+        // Сотрудники кафедры ТОиЗИ
+        ResearchAssociate emp1 = new ResearchAssociate(1234, "Сирота Александр Анатольевич",
+                "sirota@cs.vsu.ru", "информационная безопасность");
+        ResearchAssociate emp2 = new ResearchAssociate(1235, "Гаршина Вероника Викторовна",
+                "garshina@cs.vsu.ru", "системы ИИ в информационной безопасности");
+        ResearchAssociate emp3 = new ResearchAssociate(1236, "Акимов Алексей Викторович",
+                "akimov@cs.vsu.ru", "распознавание образов");
 
-        emp1.attachToInstitute(is);
-        emp2.attachToInstitute(is);
-        emp3.attachToInstitute(is);
+        emp1.attachToInstitute(toizi);
+        emp2.attachToInstitute(toizi);
+        emp3.attachToInstitute(toizi);
 
         // Преподаватель и курс
         Lecturer lecturer = new Lecturer(2001, "Малыхин А. Ю.", "malylkin@cs.vsu.ru", "информационные системы и технологии");
@@ -46,11 +46,11 @@ public class Main {
         lecturer.teachCourse(course);
 
         // Проект и участие
-        Project project = new Project("Разработка ИС", new Date(), new Date());
-        emp1.joinProject(project, 20);
+        Project project = new Project("Анализ уязвимости программного обеспечения", new Date(), new Date());
+        emp1.joinProject(project, 15);
 
         // Студент
-        Student student = new Student("Алексеева А. П.");
+        Student student = new Student("Нагулина А. В.");
         if (course.isAvailable()) {
             course.addStudent(student);
             lecturer.notifyNewStudent(student);
@@ -63,12 +63,12 @@ public class Main {
 
         System.out.println("\nКафедры на факультете " + fkn.getName() + ":\n");
         for (Institute i : fkn.getInstitutes()) {
-            System.out.println(i.getName());
+            System.out.println(i.getName() + " (ауд. " + i.getAddress() + ")");
         }
 
-        System.out.println("\nСотрудники кафедры " + is.getName() + ":\n");
-        for (ResearchAssociate e : is.getEmployees()) {
-            System.out.println(e.getName());
+        System.out.println("\nСотрудники кафедры " + toizi.getName() + ":\n");
+        for (ResearchAssociate e : toizi.getEmployees()) {
+            System.out.println(e.getName() + " [" + e.getFieldOfStudy() + "]");
         }
 
         System.out.println("\n--- Дополнительная информация ---");
