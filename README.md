@@ -35,7 +35,7 @@
 Показывает взаимодействие объектов при записи студента на курс.
 
 #### 4. Диаграмма активностей
-<img width="710" height="651" alt="image" src="https://github.com/user-attachments/assets/4eba96d2-4473-469a-85a0-6f82a048fd2f" />
+<img width="920" height="654" alt="скр5" src="https://github.com/user-attachments/assets/6d33e9e8-1163-491b-87b9-f72e82139542" />
 
 
 Описывает процесс записи студента на курс (от входа в систему до завершения обучения).
