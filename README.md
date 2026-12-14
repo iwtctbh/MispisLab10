@@ -11,7 +11,7 @@
 - студентов (Student)
 
 ### Структура проекта
-<img width="449" height="321" alt="image" src="https://github.com/user-attachments/assets/fb2ef17e-7145-4653-8362-7604ecd01617" />
+<img width="270" height="387" alt="image" src="https://github.com/user-attachments/assets/f63b8d0b-cf57-4a99-8116-00e7302de6fc" />
 
 ### Диаграммы
 
