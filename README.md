@@ -19,7 +19,7 @@
 <img width="704" height="567" alt="image" src="https://github.com/user-attachments/assets/526cb147-5dbd-41cf-a514-7bd73768d394" />
 
 #### 1. Диаграмма классов (после реинжиринга)
-<img width="1711" height="982" alt="image" src="https://github.com/user-attachments/assets/377e3041-5e89-4c66-b72d-3a24f36fc188" />
+<img width="2010" height="1524" alt="Class Diagram1" src="https://github.com/user-attachments/assets/3f35e1f5-6b7e-431e-9ccb-9aab158ff75c" />
 
 
 #### 2. Диаграмма прецедентов
