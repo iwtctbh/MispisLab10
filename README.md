@@ -29,7 +29,7 @@
 Отображает основных актёров системы (Администратор, Научный сотрудник, Преподаватель, Студент) и ключевые прецеденты.
 
 #### 3. Диаграмма последовательностей
-<img width="696" height="455" alt="image" src="https://github.com/user-attachments/assets/4b4746dd-506e-4bdf-9c87-4a3e1e758ac1" />
+<img width="2010" height="1524" alt="Class Diagram1" src="https://github.com/user-attachments/assets/5799d402-3130-44bb-9d9e-17d490587441" />
 
 
 Показывает взаимодействие объектов при записи студента на курс.
